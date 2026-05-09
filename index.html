@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#4a2c3a" />
+  <meta name="color-scheme" content="dark" />
+  <title>لكِ 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --rose: #e8a0b8;
+      --rose-deep: #c76b8a;
+      --cream: #fff8f5;
+      --gold: #d4a574;
+      --shadow: rgba(199, 107, 138, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", system-ui, sans-serif;
+      min-height: 100dvh;
+      min-height: -webkit-fill-available;
+      background: linear-gradient(145deg, #2d1b2e 0%, #4a2c3a 40%, #6b3d4f 70%, #8b5a6b 100%);
+      color: var(--cream);
+      overflow-x: hidden;
+      position: relative;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    .bg-blobs {
+      position: fixed;
+      inset: -20vh -20vw;
+      z-index: 0;
+      pointer-events: none;
+      filter: blur(30px) saturate(120%);
+      opacity: 0.55;
+    }
+
+    .blob {
+      position: absolute;
+      width: min(70vmin, 520px);
+      height: min(70vmin, 520px);
+      border-radius: 999px;
+      mix-blend-mode: screen;
+      animation: blobMove 18s ease-in-out infinite;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .blob.b1 {
+      left: 8%;
+      top: 12%;
+      background: radial-gradient(circle at 30% 30%, rgba(232, 160, 184, 0.85) 0%, rgba(199, 107, 138, 0.1) 60%, rgba(0,0,0,0) 70%);
+      animation-duration: 22s;
+    }
+
+    .blob.b2 {
+      right: 6%;
+      top: 22%;
+      background: radial-gradient(circle at 40% 40%, rgba(212, 165, 116, 0.55) 0%, rgba(199, 107, 138, 0.08) 55%, rgba(0,0,0,0) 70%);
+      animation-duration: 26s;
+      animation-direction: reverse;
+    }
+
+    .blob.b3 {
+      left: 18%;
+      bottom: 6%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 248, 245, 0.25) 0%, rgba(199, 107, 138, 0.06) 55%, rgba(0,0,0,0) 70%);
+      animation-duration: 24s;
+    }
+
+    @keyframes blobMove {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      30% { transform: translate3d(8vw, -4vh, 0) scale(1.06); }
+      60% { transform: translate3d(-6vw, 6vh, 0) scale(0.98); }
+      100% { transform: translate3d(0, 0, 0) scale(1); }
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 1rem;
+      opacity: 0.35;
+      animation: float 12s ease-in-out infinite;
+    }
+
+    .heart-img {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      object-fit: cover;
+      opacity: 0.28;
+      border: 1px solid rgba(255, 248, 245, 0.22);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+      animation: float 12s ease-in-out infinite;
+      transform: translateZ(0);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.35; }
+      90% { opacity: 0.35; }
+      100% { transform: translateY(-20vh) rotate(360deg); opacity: 0; }
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      min-height: 100dvh;
+      min-height: -webkit-fill-available;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: max(1rem, env(safe-area-inset-top, 0px) + 0.5rem)
+        max(1rem, env(safe-area-inset-right, 0px) + 0.5rem)
+        max(1rem, env(safe-area-inset-bottom, 0px) + 0.5rem)
+        max(1rem, env(safe-area-inset-left, 0px) + 0.5rem);
+      text-align: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 28rem;
+      padding: clamp(1.1rem, 3.8vw, 1.6rem);
+      border-radius: 1.6rem;
+      background: rgba(255, 248, 245, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 18px 70px rgba(0, 0, 0, 0.32), 0 10px 40px var(--shadow);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: radial-gradient(circle at 15% 10%, rgba(232, 160, 184, 0.35), rgba(0,0,0,0) 55%),
+        radial-gradient(circle at 85% 40%, rgba(212, 165, 116, 0.22), rgba(0,0,0,0) 55%);
+      pointer-events: none;
+      opacity: 0.9;
+    }
+
+    h1 {
+      font-size: clamp(1.35rem, 5.5vw + 0.5rem, 2.25rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      padding-inline: 0.25rem;
+      text-shadow: 0 2px 20px var(--shadow);
+      letter-spacing: 0.02em;
+      line-height: 1.25;
+      position: relative;
+      z-index: 1;
+    }
+
+    .title-glow {
+      background: linear-gradient(90deg, rgba(255, 248, 245, 0.95) 0%, rgba(232, 160, 184, 0.95) 45%, rgba(212, 165, 116, 0.9) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 24px rgba(232, 160, 184, 0.18);
+    }
+
+    .photo-wrap {
+      margin-bottom: 1.25rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-photo {
+      width: clamp(9rem, 42vw, 11.25rem);
+      height: clamp(9rem, 42vw, 11.25rem);
+      max-width: min(11.25rem, calc(100vw - 2rem));
+      max-height: min(11.25rem, calc(100vw - 2rem));
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid rgba(255, 248, 245, 0.45);
+      box-shadow: 0 12px 40px var(--shadow);
+      display: block;
+      margin-inline: auto;
+      transform: translateZ(0);
+    }
+
+    .subtitle {
+      font-size: clamp(0.9rem, 3.5vw, 1.05rem);
+      opacity: 0.9;
+      margin-bottom: clamp(1.25rem, 4vw, 2rem);
+      max-width: 22rem;
+      width: 100%;
+      padding-inline: 0.25rem;
+      line-height: 1.75;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      position: relative;
+      z-index: 1;
+    }
+
+    .msg-btn {
+      font-family: inherit;
+      font-size: clamp(1rem, 4vw, 1.15rem);
+      font-weight: 600;
+      padding: 0.95rem 1.75rem;
+      min-height: 3rem;
+      width: 100%;
+      max-width: min(20rem, 100%);
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--rose) 0%, var(--rose-deep) 100%);
+      color: var(--cream);
+      cursor: pointer;
+      box-shadow: 0 8px 32px var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      position: relative;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .msg-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.22) 45%, rgba(255,255,255,0) 62%);
+      transform: translateX(-120%);
+      animation: shine 5.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shine {
+      0%, 68% { transform: translateX(-120%); opacity: 0; }
+      74% { opacity: 1; }
+      84% { transform: translateX(120%); opacity: 0; }
+      100% { transform: translateX(120%); opacity: 0; }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .msg-btn:hover {
+        transform: scale(1.04);
+        box-shadow: 0 12px 40px var(--shadow);
+      }
+    }
+
+    .msg-btn:active {
+      transform: scale(0.98);
+    }
+
+    .message-box {
+      margin-top: clamp(1.25rem, 4vw, 2rem);
+      min-height: 4.5rem;
+      width: 100%;
+      max-width: min(calc(100vw - 2rem), 26rem);
+      padding: 1.1rem 1.25rem;
+      background: rgba(255, 248, 245, 0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      line-height: 1.85;
+      font-size: clamp(0.95rem, 3.8vw, 1.05rem);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      position: relative;
+      z-index: 1;
+    }
+
+    .message-box.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 0.6ch;
+      margin-inline-start: 0.15ch;
+      opacity: 0.9;
+      animation: blink 1s steps(1, end) infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 0.9; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .fx {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .pop-heart {
+      position: absolute;
+      will-change: transform, opacity;
+      animation: pop 900ms ease-out forwards;
+      filter: drop-shadow(0 10px 22px rgba(0,0,0,0.25));
+      opacity: 0;
+    }
+
+    .pop-heart.photo {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 248, 245, 0.24);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+      filter: none;
+    }
+
+    @keyframes pop {
+      0% { transform: translate(-50%, -50%) scale(0.5) rotate(-10deg); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.25) rotate(18deg); opacity: 0; }
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      padding: max(1rem, env(safe-area-inset-top, 0px))
+        max(1rem, env(safe-area-inset-right, 0px))
+        max(1rem, env(safe-area-inset-bottom, 0px))
+        max(1rem, env(safe-area-inset-left, 0px));
+      background: rgba(45, 27, 46, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    .overlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .overlay-inner {
+      text-align: center;
+      padding: 1rem;
+      max-width: min(20rem, 100%);
+      width: 100%;
+    }
+
+    .overlay-inner p {
+      font-size: clamp(1.05rem, 4.2vw, 1.2rem);
+      line-height: 1.65;
+      margin-bottom: 0.5rem;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    .overlay-inner span {
+      font-size: 2rem;
+      display: block;
+      margin-top: 1rem;
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.85; }
+    }
+
+    .mute-toggle {
+      position: fixed;
+      z-index: 50;
+      bottom: max(0.75rem, calc(env(safe-area-inset-bottom, 0px) + 0.35rem));
+      left: max(0.75rem, calc(env(safe-area-inset-left, 0px) + 0.35rem));
+      font-family: inherit;
+      font-size: max(0.8rem, 0.75rem);
+      padding: 0.55rem 1rem;
+      min-height: 2.75rem;
+      min-width: 2.75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(0, 0, 0, 0.25);
+      color: var(--cream);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .blob,
+      .heart,
+      .msg-btn::after,
+      .overlay-inner span,
+      .message-box,
+      .cursor,
+      .pop-heart {
+        animation: none !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+
+  <div class="overlay" id="overlay" role="button" tabindex="0" aria-label="ابدأ التشغيل">
+    <div class="overlay-inner">
+      <p>اضغطي في أي مكان عشان الأغنية تشتغل وتفضلي معايا 💕</p>
+      <p>صنع بكل حب</p>
+      <span>♪</span>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop playsinline preload="auto"></audio>
+
+  <button type="button" class="mute-toggle" id="muteBtn" aria-pressed="false">كتم / صوت</button>
+
+  <main class="wrap">
+    <section class="card" aria-label="رسالة حب">
+      <!-- لو حطيت Data URL طويل هنا واحفظ الملف (Ctrl+S) هيظهر تلقائي. أو استخدم ملف so.jpg جنب الصفحة. -->
+      <div class="photo-wrap" id="photoWrap">
+        <img
+          id="heroPhoto"
+          class="hero-photo"
+          src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImciIGN4PSIzMiUiIGN5PSIyOCUiIHI9Ijc1JSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZjZTRlYyIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjYzc2YjhhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNGEyYzNhIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSIxMDAiIGZpbGw9InVybCgjZykiLz48cGF0aCBmaWxsPSIjZmZmOGY1IiBmaWxsLW9wYWNpdHk9Ii45NCIgZD0iTTEwMCAxNzBjLTM0LTI2LTU2LTQ1LTU2LTczIDAtMjEgMTctMzggMzgtMzggMTEgMCAyMiA1IDI4IDEzIDYtOCAxNy0xMyAyOC0xMyAyMSAwIDM4IDE3IDM4IDM4IDAgMjgtMjIgNDctNTYgNzNsLTEwIDgtMTAtOHoiLz48L3N2Zz4="
+          alt="صورة حبيبتي"
+          width="180"
+          height="180"
+          decoding="async"
+        />
+      </div>
+      <h1 class="title-glow">صباح الخير الاول</h1>
+      <p class="subtitle">انا بحبك اوي اوي اوي  خدي بالك في الكثير من سلمي جيمنج في الصفحة</p>
+      <button type="button" class="msg-btn" id="loveBtn">اضغطي هنا كتير 💗</button>
+      <div class="message-box" id="messageBox" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      /* ========== عدّل من هنا ========== */
+      /* صورة داخل الملف: سطر واحد يبدأ بـ data:image/jpeg;base64, أو data:image/png;base64, */
+      var PHOTO_INLINE = "";
+      /* ملف جنب الصفحة أو رابط — يتجاهل لو في src صورة حقيقية (مش الـ SVG الافتراضي). فاضي = مفيش ملف خارجي */
+      var PHOTO_URL = "so.jpg";
+      /* ملف الأغنية جنب الصفحة (زي so.jpg). فاضي = يحاول song.mp3 بس */
+      var LOCAL_SONG =
+        "Bahaa Sultan - Ma3aya  2025  بهاء سلطان - معايا (من فيلم ولنا فى الخيال ... حب).mp3";
+      /* رابط مباشر لملف صوت من النت — لو فيه قيمة يتجاهل LOCAL_SONG */
+      var SONG_MP3_URL = "";
+      /* ================================= */
+
+      var messages = [
+        "بحبك بشكل بسيط… بس ثابت. زي عادة حلوة مبتروحش.",
+        "أنا مش بعرف أشرح الحب، بس بعرف أكون مطمّن عليكي.",
+        "أكتر حاجة بحبها فيكي إنك بتخلي الدنيا أهدى حتى لو كانت زحمة.",
+        "أنتِ مش بس حلوة… أنتِ راحة.",
+        "لو يومك تقيل، ابعتيلي كلمة واحدة بس… وأنا هفهم.",
+        "أنا بحب تفاصيلك الصغيرة اللي محدش بياخد باله منها.",
+        "بحب صوتك لما تحكي، وبحب سكوتك لما تبقي مرتاحة.",
+        "وجودك في يومي فارق… ومش فارق بسيط.",
+        "أنا فخور بيكي حتى في الأيام اللي إنتِ مش فخورة فيها بنفسك.",
+        "أنتِ تستاهلي حد يختارك كل يوم… وأنا بعمل كده بقلبي.",
+        "بحبك لما تضحكي، ولما تزعلي، ولما تبقي نفسك من غير تكلّف.",
+        "أنا مش بوعدك إن الدنيا سهلة… بس بوعدك إنك مش لوحدك.",
+        "أنتِ أول شخص بحب أحكيله أي حاجة تحصل… حتى لو كانت حاجة تافهة.",
+        "أنا بحس إني في بيتي لما بتطمني عليا.",
+        "في حاجات كتير حلوة في الدنيا… بس إنتِ أحلى قرار.",
+        "أنا بحبك حب واقعي: فيه اهتمام، وفيه خوف عليكي، وفيه احترام.",
+        "مش مهم اليوم كان عامل إزاي… المهم في آخره إنك بخير.",
+        "أنا نفسي أبقى السبب اللي يخليكي تبتسمي من غير مجهود.",
+        "لو اتخانقنا يوم… أنا مش بسيب. أنا برجع وأصلّح.",
+        "بحب شطارتك، وبحب طيبتك، وبحب إنك بتتعبي عشان اللي حواليكي.",
+        "أنتِ جميلة حتى وإنتِ تعبانة… وحتى وإنتِ مش شايفة ده.",
+        "أنا بحبك زي ما إنتِ… مش زي ما الناس عايزاكي تكوني.",
+        "مبحبش فكرة إنك تزعلِي لوحدك… أنا مكاني جنبك.",
+        "أنا بحب إنك بتفهمي من عيني قبل ما أتكلم.",
+        "وجودك بيصلّح حاجات كتير جوايا من غير ما تعملي حاجة.",
+        "أنا بحبك، وبحترمك، وبخاف عليكي… دي الثلاثة اللي مبسيبهمش.",
+        "في زحمة الدنيا… إنتِ الحاجة اللي بتثبتني.",
+        "أنا نفسي أشوفك مبسوطة… وده عندي أهم من أي حاجة.",
+        "لو الحياة قست عليكي… خليكي فاكرة إن في حد شايفك وبيراهن عليكي.",
+        "أنتِ مش «نصّي الحلو»… أنتِ الحلو كله.",
+        "أنا بحب إنك لما بتفرحي بتنوّري المكان.",
+        "أنا مش بقول كلام كتير… بس قلبي بيقولك كل يوم: أنا معاكي.",
+        "في حاجات كتير بتتصلّح لما بسمع «اطمن» منك.",
+        "أنا بحبك حب ملوش صوت عالي… بس ملوش نهاية.",
+        "لو كان في زرار يوقف تعبك… كنت ضغطت عليه طول اليوم.",
+        "أكتر حاجة بتفرحني إنك تبقي مطمّنة ونايمة كويس.",
+        "أنا بحبك لأنك حقيقية… ومش بتحاولي تبقي حد تاني.",
+        "حتى لو اتأخرت في الرد… قلبي عمره ما اتأخر عنك.",
+        "أنا نفسي تبقي دايمًا شايفة نفسك بعيني أنا.",
+        "ممكن الدنيا تغلبنا… بس إحنا نغلبها سوا.",
+        "أنتِ الوحيدة اللي كلامها بيريّحني حتى لو بتعاتبني.",
+        "بحبك… وعايزك تبقي بخير… دي جملتي المفضلة.",
+        "أنا بحب يومي لما يبدأ منك… ولما ينتهي عليكِ.",
+        "مش لازم تكوني قوية طول الوقت… أنا موجود.",
+        "لو في حاجة مزعلاكي… قوليلي، حتى لو مش عارف أحل… بس هسمع صح.",
+        "أنا بحبك لأنك بتدي معنى للحاجات العادية.",
+        "أنا بحبك حب يخليك تحسي بالأمان… مش حب يدوّخك.",
+        "وعد مني: عمري ما أقلّل منك… ولا من أحلامك.",
+        "أنتِ بالنسبة لي مش شخص… أنتِ إحساس.",
+        "أنا بحبك… وده كفاية يخليني أتعلم أبقى أحسن.",
+        "لو اتوترتي… خدي نفس… وأنا معاكي.",
+        "أنا بحبك حتى وإنتِ ساكتة… وحتى وإنتِ مش قادرة تشرحي.",
+        "اللي بيني وبينك مش كلام… ده طمأنينة.",
+        "أنا بحبك لأنك بتفهمي قلبي… حتى لما لساني يغلط.",
+        "أنتِ أهم حاجة عندي… وبس.",
+        "بحبك… ومش عايز منك غير إنك تفضلي بخير.",
+        "أنا بحبك، وبفرح بيكي، وبستنى نجاحك كأنه نجاحي.",
+        "في كل مرة بتعدّي عليا… بتسيبي أثر حلو.",
+        "أنا بحبك… وبحب شكل الحياة وهي معاكي.",
+        "أنا بحبك حب بسيط: رسالة، سؤال، اهتمام… بس من القلب.",
+        "لو في يوم حسيتي إنك تقيلة… افتكري إني شايفك نعمة.",
+        "أنا بحبك… وده مش بيتغير.",
+      ];
+
+      function shuffledCopy(arr) {
+        var a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i];
+          a[i] = a[j];
+          a[j] = t;
+        }
+        return a;
+      }
+
+      var messageBag = shuffledCopy(messages);
+      var lastMessage = null;
+
+      var overlay = document.getElementById("overlay");
+      var audio = document.getElementById("bgMusic");
+      var muteBtn = document.getElementById("muteBtn");
+      var loveBtn = document.getElementById("loveBtn");
+      var messageBox = document.getElementById("messageBox");
+      var hearts = document.getElementById("hearts");
+      var fx = document.getElementById("fx");
+      var photoWrap = document.getElementById("photoWrap");
+      var heroPhoto = document.getElementById("heroPhoto");
+
+      var PLACEHOLDER_SVG =
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImciIGN4PSIzMiUiIGN5PSIyOCUiIHI9Ijc1JSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZjZTRlYyIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjYzc2YjhhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNGEyYzNhIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSIxMDAiIGZpbGw9InVybCgjZykiLz48cGF0aCBmaWxsPSIjZmZmOGY1IiBmaWxsLW9wYWNpdHk9Ii45NCIgZD0iTTEwMCAxNzBjLTM0LTI2LTU2LTQ1LTU2LTczIDAtMjEgMTctMzggMzgtMzggMTEgMCAyMiA1IDI4IDEzIDYtOCAxNy0xMyAyOC0xMyAyMSAwIDM4IDE3IDM4IDM4IDAgMjgtMjIgNDctNTYgNzNsLTEwIDgtMTAtOHoiLz48L3N2Zz4=";
+      var PLACEHOLDER_MARK = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmci";
+
+      function isBuiltInPlaceholder(src) {
+        return !src || src.indexOf(PLACEHOLDER_MARK) === 0;
+      }
+
+      var inline = PHOTO_INLINE && String(PHOTO_INLINE).trim();
+      var fileOrUrl = PHOTO_URL && String(PHOTO_URL).trim();
+      var fromHtml = (heroPhoto.getAttribute("src") || "").trim();
+
+      var triedExternalPhoto = false;
+      if (inline) {
+        heroPhoto.src = inline;
+      } else if (fileOrUrl && isBuiltInPlaceholder(fromHtml)) {
+        triedExternalPhoto = true;
+        heroPhoto.src = fileOrUrl;
+      } else if (!fromHtml) {
+        photoWrap.style.display = "none";
+      }
+
+      if (photoWrap.style.display !== "none") {
+        heroPhoto.onerror = function () {
+          if (triedExternalPhoto) {
+            triedExternalPhoto = false;
+            heroPhoto.src = PLACEHOLDER_SVG;
+            heroPhoto.onerror = function () {
+              photoWrap.style.display = "none";
+            };
+          } else {
+            photoWrap.style.display = "none";
+          }
+        };
+      }
+
+      audio.removeAttribute("src");
+      while (audio.firstChild) {
+        audio.removeChild(audio.firstChild);
+      }
+      if (SONG_MP3_URL && String(SONG_MP3_URL).trim()) {
+        var netSrc = document.createElement("source");
+        netSrc.src = SONG_MP3_URL.trim();
+        netSrc.type = "audio/mpeg";
+        audio.appendChild(netSrc);
+      } else {
+        function songType(path) {
+          var ext = (path.split(".").pop() || "").toLowerCase();
+          if (ext === "ogg") return "audio/ogg";
+          if (ext === "wav") return "audio/wav";
+          if (ext === "m4a" || ext === "mp4") return "audio/mp4";
+          return "audio/mpeg";
+        }
+        var local = LOCAL_SONG && String(LOCAL_SONG).trim();
+        if (local) {
+          var locSrc = document.createElement("source");
+          locSrc.src = local;
+          locSrc.type = songType(local);
+          audio.appendChild(locSrc);
+        }
+        var fb = document.createElement("source");
+        fb.src = "song.mp3";
+        fb.type = "audio/mpeg";
+        audio.appendChild(fb);
+      }
+      audio.load();
+
+      function burstHearts(x, y) {
+        if (!fx) return;
+        var symbols = ["💕", "✨", "♥", "🌸", "💗"];
+        var heartPhotoSrc = !isBuiltInPlaceholder(heroPhoto.src) ? heroPhoto.src : "";
+        for (var n = 0; n < 12; n++) {
+          var s;
+          if (heartPhotoSrc) {
+            s = document.createElement("img");
+            s.className = "pop-heart photo";
+            s.src = heartPhotoSrc;
+            s.alt = "";
+            s.decoding = "async";
+            s.loading = "eager";
+          } else {
+            s = document.createElement("span");
+            s.className = "pop-heart";
+            s.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+          }
+          s.style.left = x + "px";
+          s.style.top = y + "px";
+          var dx = (Math.random() * 2 - 1) * 120;
+          var dy = (Math.random() * 2 - 1) * 140 - 20;
+          s.style.setProperty("--dx", dx.toFixed(0) + "px");
+          s.style.setProperty("--dy", dy.toFixed(0) + "px");
+          if (!heartPhotoSrc) {
+            s.style.fontSize = (14 + Math.random() * 18).toFixed(0) + "px";
+          }
+          s.style.animationDelay = (Math.random() * 80).toFixed(0) + "ms";
+          fx.appendChild(s);
+          (function (el) {
+            setTimeout(function () {
+              if (el && el.parentNode) el.parentNode.removeChild(el);
+            }, 1100);
+          })(s);
+        }
+      }
+
+      var typingTimer = null;
+      function typeText(el, text) {
+        if (typingTimer) {
+          clearInterval(typingTimer);
+          typingTimer = null;
+        }
+        var i = 0;
+        el.innerHTML = "";
+        var cursor = document.createElement("span");
+        cursor.className = "cursor";
+        cursor.textContent = "▍";
+        el.appendChild(cursor);
+        typingTimer = setInterval(function () {
+          var chunk = text.slice(0, i + 1);
+          el.textContent = chunk;
+          el.appendChild(cursor);
+          i++;
+          if (i >= text.length) {
+            clearInterval(typingTimer);
+            typingTimer = null;
+            setTimeout(function () {
+              if (cursor && cursor.parentNode) cursor.parentNode.removeChild(cursor);
+            }, 450);
+          }
+        }, 18);
+      }
+
+      var floatPhotoSrc = !isBuiltInPlaceholder(heroPhoto.src) ? heroPhoto.src : "";
+      for (var i = 0; i < 18; i++) {
+        var h;
+        if (floatPhotoSrc) {
+          h = document.createElement("img");
+          h.className = "heart-img";
+          h.src = floatPhotoSrc;
+          h.alt = "";
+          h.decoding = "async";
+          h.loading = "eager";
+          h.style.width = (16 + Math.random() * 14).toFixed(0) + "px";
+          h.style.height = h.style.width;
+          h.style.opacity = (0.18 + Math.random() * 0.16).toFixed(2);
+        } else {
+          h = document.createElement("span");
+          h.className = "heart";
+          h.textContent = ["💕", "✨", "♥", "🌸"][i % 4];
+        }
+        h.style.left = Math.random() * 100 + "%";
+        h.style.animationDelay = Math.random() * 10 + "s";
+        h.style.animationDuration = 10 + Math.random() * 8 + "s";
+        hearts.appendChild(h);
+      }
+
+      function startExperience() {
+        overlay.classList.add("hidden");
+        audio.volume = 0.55;
+        var p = audio.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(function () {});
+        }
+      }
+
+      overlay.addEventListener("click", startExperience);
+      overlay.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          startExperience();
+        }
+      });
+
+      muteBtn.addEventListener("click", function () {
+        audio.muted = !audio.muted;
+        muteBtn.setAttribute("aria-pressed", audio.muted ? "true" : "false");
+        muteBtn.textContent = audio.muted ? "تشغيل الصوت" : "كتم / صوت";
+      });
+
+      loveBtn.addEventListener("click", function () {
+        if (!messageBag.length) {
+          messageBag = shuffledCopy(messages);
+          if (lastMessage && messageBag.length > 1 && messageBag[0] === lastMessage) {
+            var swapWith = 1 + Math.floor(Math.random() * (messageBag.length - 1));
+            var tmp = messageBag[0];
+            messageBag[0] = messageBag[swapWith];
+            messageBag[swapWith] = tmp;
+          }
+        }
+        var msg = messageBag.pop();
+        lastMessage = msg;
+        messageBox.classList.remove("visible");
+        void messageBox.offsetWidth;
+        typeText(messageBox, msg);
+        messageBox.classList.add("visible");
+
+        var rect = loveBtn.getBoundingClientRect();
+        var x = rect.left + rect.width / 2;
+        var y = rect.top + rect.height / 2;
+        burstHearts(x, y);
+      });
+    })();
+  </script>
+</body>
+</html>
